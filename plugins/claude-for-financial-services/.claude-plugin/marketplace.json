@@ -1,0 +1,22 @@
+{
+  "name": "claude-for-financial-services",
+  "version": "1.0.0",
+  "description": "Financial services plugins for Claude Code — analytics, forecasting, and KPI tools for Salesforce data",
+  "owner": {
+    "name": "Claude for Financial Services",
+    "url": "https://github.com/gsaintenac/salesforce-meta-tool-identity-propagation"
+  },
+  "plugins": [
+    {
+      "name": "financial-analysis",
+      "version": "1.0.0",
+      "description": "Revenue analytics, pipeline forecasting, and financial KPI tools powered by Salesforce data",
+      "source": "./financial-analysis",
+      "author": {
+        "name": "Claude for Financial Services"
+      },
+      "keywords": ["finance", "salesforce", "revenue", "pipeline", "forecast", "kpi", "analytics"],
+      "category": "analytics"
+    }
+  ]
+}

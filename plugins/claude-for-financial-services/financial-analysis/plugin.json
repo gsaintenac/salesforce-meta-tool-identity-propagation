@@ -1,0 +1,22 @@
+{
+  "name": "financial-analysis",
+  "version": "1.0.0",
+  "description": "Financial analysis tools powered by Salesforce data — revenue analytics, pipeline forecasting, account health scoring, and KPI calculation",
+  "author": {
+    "name": "Claude for Financial Services",
+    "url": "https://github.com/gsaintenac/salesforce-meta-tool-identity-propagation"
+  },
+  "license": "MIT",
+  "keywords": ["finance", "salesforce", "revenue", "pipeline", "forecast", "kpi", "analytics"],
+  "mcpServers": {
+    "financial-analysis": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["${pluginDir}/src/server.py"],
+      "env": {
+        "SF_INSTANCE_URL": "${SF_INSTANCE_URL}",
+        "SF_ACCESS_TOKEN": "${SF_ACCESS_TOKEN}"
+      }
+    }
+  }
+}
