@@ -33,6 +33,7 @@ from starlette.requests import Request
 from starlette.responses import JSONResponse
 
 from salesforce_client import SalesforceClient, _request_token
+import financial_services_plugin
 
 log = logging.getLogger("salesforce_mcp")
 
@@ -437,6 +438,9 @@ async def process_approval(
     if len(items) == 1:
         return json.dumps(items[0])
     return json.dumps(result)
+
+
+financial_services_plugin.register(mcp, sf)
 
 
 class BearerTokenMiddleware(BaseHTTPMiddleware):
